@@ -1,0 +1,7 @@
+.DS_Store
+*.log
+drafts/
+private/
+*.local.*
+CONTENT-SLOTS.md
+README.md
