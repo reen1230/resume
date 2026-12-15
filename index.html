@@ -101,6 +101,12 @@
         <h2 id="projects-h"><span lang="zh-Hant">精選專案</span><span lang="en">Selected Projects</span></h2>
         <div class="projects">
           <article class="card project">
+            <h3><span lang="zh-Hant">按量計費（Pay-as-you-go）付款人管理</span><span lang="en">Pay-as-you-go Payer Management</span></h3>
+            <p class="meta">2025 – <span lang="zh-Hant">現在 · 近期主力大功能 · 主筆設計與後端實作</span><span lang="en">Present · Recent flagship feature · Design author and backend implementation</span></p>
+            <p><span lang="zh-Hant">2025 年起推動的按量計費功能，讓組織的委派管理員可以轉移與接手付款人、依實際用量計費。橫跨 4 個系統：入口網站、B2B 後端、計費引擎與外部雲端網管平台。我主筆設計文件，定義付款人轉移、計費切分與合約終止流程，並與外部平台團隊對齊 API；隨需求改版持續迭代規格。後端負責 DB schema 與 migration、終止前置檢查、冪等保護（防重複計費）、存取異常告警與外部平台錯誤處理，並拆票分派給組員實作。</span><span lang="en">A usage-based billing feature driven since 2025 that lets an organization's delegated admins transfer or take over the payer role and be billed by actual usage. It spans 4 systems: a portal, a B2B backend, a billing engine and an external cloud management platform. I authored the design doc, defining payer transfer, billing split and contract termination, aligned APIs with the external platform team, and iterated the spec as requirements evolved. On the backend I built the DB schema and migrations, pre-termination checks, idempotency guards against double billing, access-anomaly alerting and external-platform error handling, and broke the work down for teammates to implement.</span></p>
+            <ul class="tags"><li>Python</li><li>SQLAlchemy</li><li>Alembic</li><li>Billing</li><li>Idempotency</li><li>Spec-driven Design</li><li>Cross-team API</li></ul>
+          </article>
+          <article class="card project">
             <h3><span lang="zh-Hant">金流整合與訂閱自動續約</span><span lang="en">Payments and Subscription Auto-Renewal</span></h3>
             <p class="meta">2020 – 2026 · <span lang="zh-Hant">後端負責人</span><span lang="en">Backend owner</span></p>
             <p><span lang="zh-Hant">B2C 電商的 FastSpring 金流整合：商品同步與發布、webhook、防重複扣款、付款失敗與拒付處理。訂閱自動續約：授權開通對應、續約同意流程、通知信與續約失敗查詢 API。</span><span lang="en">FastSpring integration for a B2C marketplace: product sync and publishing, webhooks, duplicate-charge protection, payment-failure and decline handling. Subscription auto-renewal: license fulfillment mapping, renewal consent flow, notification emails and failed-fulfillment lookup APIs.</span></p>
@@ -111,12 +117,6 @@
             <p class="meta">2026 · <span lang="zh-Hant">主導選型、設計與遷移規劃（進行中）</span><span lang="en">Lead: selection, design, migration plan (in progress)</span></p>
             <p><span lang="zh-Hant">11 個服務、367 個 Lambda。以共用 Usage Plan 讓前端與第三方金流零改動；將 189 個 function 的服務拆成 5 個 stack 避開 CloudFormation 500 resource 上限；用 opt-in 部署與雙框架一致性檢查確保並行期間 production 不受影響。dev 環境已與舊框架完全一致，正式環境推進中；撰寫設計與 SOP 文件並分派子任務給 3 位組員。</span><span lang="en">11 services, 367 Lambda functions. A shared usage plan meant zero changes for clients and the payment provider; a 189-function service was split into 5 stacks to stay under the 500-resource CloudFormation limit; opt-in deploys and automated parity checks kept production unaffected during the parallel run. Dev is at full parity; production rollout is in progress. I wrote the design and SOP docs and delegated sub-tasks to 3 engineers.</span></p>
             <ul class="tags"><li>AWS SAM</li><li>CloudFormation</li><li>AWS Lambda</li><li>API Gateway</li><li>Serverless Framework</li></ul>
-          </article>
-          <article class="card project">
-            <h3><span lang="zh-Hant">按量計費付款人管理</span><span lang="en">Pay-as-you-go Payer Management</span></h3>
-            <p class="meta">2024 – 2026 · <span lang="zh-Hant">主筆設計與後端實作</span><span lang="en">Design author and backend implementation</span></p>
-            <p><span lang="zh-Hant">橫跨入口網站、B2B 後端、計費引擎與外部雲平台的按量計費功能，處理付款人轉移、計費切分與終止流程。負責 DB schema、終止前置檢查、冪等保護、異常告警與外部平台錯誤處理。</span><span lang="en">Usage-based billing spanning a portal, a B2B backend, a billing engine and an external cloud platform, covering payer transfer, billing split and termination. I built the DB schema, pre-termination checks, idempotency guards, anomaly alerting and external-platform error handling.</span></p>
-            <ul class="tags"><li>Python</li><li>SQLAlchemy</li><li>Alembic</li><li>Billing</li><li>Idempotency</li></ul>
           </article>
           <article class="card project">
             <h3><span lang="zh-Hant">Production 可靠性與事故處理</span><span lang="en">Production Reliability and Incident Response</span></h3>
@@ -160,6 +160,7 @@
               <p class="org"><span lang="zh-Hant">Zyxel 集團・兆勤科技（Zyxel Networks）<br><small>2012 起連續任職 Zyxel 集團 14 年；2020/6 集團內轉調，從 App 開發轉為後端與技術領導</small></span><span lang="en">Zyxel Group · Zyxel Networks<br><small>14 years with the Zyxel Group since 2012; internal transfer in 2020/6, from app development to backend and technical leadership</small></span></p>
               <ul>
                 <li><span lang="zh-Hant">帶領 4 位工程師的後端團隊。</span><span lang="en">Lead a backend team of 4 engineers.</span></li>
+                <li><span lang="zh-Hant">2025 年起主筆並主導按量計費（Pay-as-you-go）付款人管理：跨 4 個系統的設計文件、與外部平台團隊對齊 API、後端計費與終止流程實作。</span><span lang="en">Since 2025, authored and led Pay-as-you-go payer management: the design doc across 4 systems, API alignment with an external platform team, and backend billing and termination flows.</span></li>
                 <li><span lang="zh-Hant">負責 B2C 電商與 B2B 合作夥伴平台的 Python serverless 後端：金流、訂閱續約、授權開通、按量計費。</span><span lang="en">Python serverless backends for a B2C marketplace and a B2B partner platform: payments, subscription renewal, license activation, usage-based billing.</span></li>
                 <li><span lang="zh-Hant">2024–2026 負責團隊過半數設計規劃工作項目；拆解並分派近千項工作給 10 位以上工程師。</span><span lang="en">Owned more than half of the team's design and planning work items (2024–2026); broke down and delegated nearly 1,000 work items to 10+ engineers.</span></li>
                 <li><span lang="zh-Hant">2021–2026 年 review 並合併 1,200 多個同事的 Pull Request，涵蓋 13 位工程師，負責團隊程式碼品質把關與合併。</span><span lang="en">Reviewed and merged 1,200+ pull requests from 13 engineers (2021–2026), acting as the team's code quality gate.</span></li>
